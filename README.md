@@ -202,10 +202,10 @@ Open the project notebook and execute the cells.
 ## 📁 Project Structure
 
 ```text
-SmartCluster/
+SmartCart/
 │
 ├── smartcart_customers.csv
-├── SmartCart.ipynb
+├── SmartCard.ipynb
 ├── README.md
 ```
 
