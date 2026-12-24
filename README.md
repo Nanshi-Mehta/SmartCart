@@ -1,10 +1,12 @@
-# 🛒 SmartCluster – Customer Segmentation Using Unsupervised Machine Learning
+# 🛒 SmartCart – E-commerce Customer Segmentation System
 
 ## 📌 Project Overview
 
-SmartCluster is an Unsupervised Machine Learning project that focuses on customer segmentation based on purchasing behavior, income, spending patterns, and demographic information.
+SmartCart is an Unsupervised Machine Learning-based E-commerce Customer Segmentation System that identifies distinct customer groups based on their income, purchasing behavior, spending patterns, and demographic information.
 
-The project uses clustering algorithms to identify distinct customer segments and understand their shopping behavior. These insights can help businesses develop targeted marketing strategies, improve customer engagement, and make data-driven business decisions.
+The system applies clustering algorithms such as K-Means and Agglomerative Clustering to segment customers and uncover meaningful shopping patterns.
+
+It helps businesses understand customer behavior, identify high-value customers, and develop targeted marketing strategies using data-driven insights.
 
 ## 🎯 Project Objectives
 
