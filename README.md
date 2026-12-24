@@ -205,7 +205,7 @@ Open the project notebook and execute the cells.
 SmartCart/
 │
 ├── smartcart_customers.csv
-├── SmartCard.ipynb
+├── smartCard.ipynb
 ├── README.md
 ```
 
