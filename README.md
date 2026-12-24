@@ -203,7 +203,7 @@ Open the project notebook and execute the cells.
 SmartCluster/
 │
 ├── smartcart_customers.csv
-├── SmartCart_Customer_Segmentation.ipynb
+├── SmartCart.ipynb
 ├── README.md
 ```
 
